@@ -16,5 +16,77 @@
         "prix": 5200,
         "image": "images/ktm250.jpg",
         "boost": false
-    }
+    },
+    {
+    "modele": "Honda CRF 250R",
+    "cylindree": 250,
+    "annee": 2024,
+    "etat": "Neuf",
+    "prix": 8490,
+    "image": "images/crf250r.jpg",
+    "boost": true
+},
+{
+    "modele": "Kawasaki KX 450",
+    "cylindree": 450,
+    "annee": 2022,
+    "etat": "Occasion",
+    "prix": 5390,
+    "image": "images/kx450.jpg",
+    "boost": true
+},
+{
+    "modele": "Yamaha YZ 250F",
+    "cylindree": 250,
+    "annee": 2025,
+    "etat": "Neuf",
+    "prix": 9290,
+    "image": "images/yz250f.jpg",
+    "boost": true
+},
+{
+    "modele": "Suzuki RM-Z 250",
+    "cylindree": 250,
+    "annee": 2021,
+    "etat": "Occasion",
+    "prix": 3890,
+    "image": "images/rmz250.jpg",
+    "boost": true
+},
+{
+    "modele": "KTM 125 SX",
+    "cylindree": 125,
+    "annee": 2023,
+    "etat": "Occasion",
+    "prix": 4990,
+    "image": "images/ktm125.jpg",
+    "boost": true
+},
+{
+    "modele": "Husqvarna TC 125",
+    "cylindree": 125,
+    "annee": 2025,
+    "etat": "Neuf",
+    "prix": 8190,
+    "image": "images/tc125.jpg",
+    "boost": true
+},
+{
+    "modele": "GasGas MC 250F",
+    "cylindree": 250,
+    "annee": 2023,
+    "etat": "Occasion",
+    "prix": 5790,
+    "image": "images/mc250f.jpg",
+    "boost": true
+},
+{
+    "modele": "YCF BigY 190",
+    "cylindree": 190,
+    "annee": 2024,
+    "etat": "Neuf",
+    "prix": 2990,
+    "image": "images/ycf190.jpg",
+    "boost": true
+}
 ] 
