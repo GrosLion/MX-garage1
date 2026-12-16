@@ -1,0 +1,20 @@
+[
+    {
+        "modele": "Yamaha YZ 125",
+        "cylindree": 125,
+        "annee": 2024,
+        "etat": "Occasion",
+        "prix": 4590,
+        "image": "images/yz125.jpg",
+        "boost": true
+    },
+    {
+        "modele": "KTM 250 SX",
+        "cylindree": 250,
+        "annee": 2023,
+        "etat": "Occasion",
+        "prix": 5200,
+        "image": "images/ktm250.jpg",
+        "boost": false
+    }
+] 

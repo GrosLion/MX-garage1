@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
+    <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MX-garage</title>
@@ -12,28 +14,35 @@
         <div class="haut_page">
             <button class="logo">MX_GARAGE</button>
             <nav>
-                <button>Acceuil</button>
+                <button>Accueil</button>
                 <button>Boutique</button>
                 <button>A propos</button>
             </nav>
         </div>
-        <div class="baniere">
-            <h1>Vivez la passion du motocross !</h1>
-            <h2>Retrouvez une selection de moto cross et dirt bike, neuves et d'occasions garanties jusqu'à 3 ans !
-            </h2>
-            <button>Découvrir la boutique</button>
-        </div>
-        <h2>En ce moment</h2>
-        <div class="template">
-            <img src="images/yz125.jpg" alt="Yamaha YZ 125">
-            <h3>Yamaha YZ 125</h3>
-            <p>Cylindrée : 125 cm³</p>
-            <p>Année : 2024</p>
-            <p>État : Occasion</p>
-            <p class="prix">4 590 €</p>
-            <button>Voir la moto</button>
-        </div>
     </header>
+    <div class="baniere">
+        <h1>Vivez la passion du motocross !</h1>
+        <h2>Retrouvez une selection de moto cross et dirt bike, neuves et d'occasions garanties jusqu'à 3 ans !
+        </h2>
+        <button>Découvrir la boutique</button>
+    </div>
+    <h2>En ce moment</h2>
+
+    <div class="carte">
+
+        <template id="modele-carte">
+            <div class="template">
+                <img alt="">
+                <h3></h3>
+                <p class="cylindree"></p>
+                <p class="annee"></p>
+                <p class="etat"></p>
+                <p class="prix"></p>
+                <button>Voir la moto</button>
+
+            </div>
+        </template>
+    </div>
 </body>
 
 </html>
