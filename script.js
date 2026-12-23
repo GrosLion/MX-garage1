@@ -4,6 +4,7 @@ async function afficherMotos() {
 
     let template = document.querySelector("#modele-carte");
     let conteneur = document.querySelector(".carte");
+    let delai = 0;
 
     for (let moto of motos) {
 
@@ -19,6 +20,8 @@ async function afficherMotos() {
             carte.querySelector(".etat").textContent = "État : " + moto.etat;
             carte.querySelector(".prix").textContent = moto.prix + " €";
 
+            carte.querySelector(".template").style.animationDelay = delai + "s";
+            delai += 0.15;
             conteneur.appendChild(carte);
         }
     }

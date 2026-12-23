@@ -42,7 +42,7 @@
     "etat": "Neuf",
     "prix": 9290,
     "image": "images/yz250f.jpg",
-    "boost": true
+    "boost": false
 },
 {
     "modele": "Suzuki RM-Z 250",
@@ -51,7 +51,7 @@
     "etat": "Occasion",
     "prix": 3890,
     "image": "images/rmz250.jpg",
-    "boost": true
+    "boost": false
 },
 {
     "modele": "KTM 125 SX",
@@ -60,7 +60,7 @@
     "etat": "Occasion",
     "prix": 4990,
     "image": "images/ktm125.jpg",
-    "boost": true
+    "boost": false
 },
 {
     "modele": "Husqvarna TC 125",
@@ -69,7 +69,7 @@
     "etat": "Neuf",
     "prix": 8190,
     "image": "images/tc125.jpg",
-    "boost": true
+    "boost": false
 },
 {
     "modele": "GasGas MC 250F",
@@ -78,7 +78,7 @@
     "etat": "Occasion",
     "prix": 5790,
     "image": "images/mc250f.jpg",
-    "boost": true
+    "boost": false
 },
 {
     "modele": "YCF BigY 190",
@@ -87,6 +87,7 @@
     "etat": "Neuf",
     "prix": 2990,
     "image": "images/ycf190.jpg",
-    "boost": true
+    "boost": false
 }
+
 ] 

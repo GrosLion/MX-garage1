@@ -1,4 +1,15 @@
+/* animation cartes*/
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 .haut_page {
     display: flex;
     justify-content: space-between;
@@ -29,6 +40,8 @@
 }
 body {
     margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F5F5;
 }
 
 .baniere {
@@ -73,11 +86,13 @@ body {
 .template {
     width: 300px;
     text-align: center;
-    border-color: #18181B;
-    border: 2px solid #000000;
-    border-radius: 8px;      
-    padding: 40px;
-    background-color: #f3f0f0;
+    background-color: white;
+    border: 1px solid #E5E5E5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    animation: apparition 0.6s ease backwards;
 }
 
 .template img {
@@ -88,6 +103,7 @@ body {
 
 .template h3 {
     font-size: 22px;
+    margin-bottom: 15px;
 }
 
 .template p {
@@ -97,15 +113,18 @@ body {
 
 .template .prix {
     color: #EA580C;
-    font-size: 22px;
+    font-size: 24px;
     font-weight: bold;
+    margin-top: 20px;
 }
 .carte {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 35px;
     padding: 40px;
+    max-width: 1400px;
+    margin: auto;
 }
 .template button {
     background-color: #18181B;
@@ -127,3 +146,27 @@ body {
 .template button:hover {
     background-color: #EA580C;
 }
+.titre_section {
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+    margin-top: 60px;
+    color: #18181B;
+}
+.titre_section {
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+    margin-top: 60px;
+    margin-bottom: 10px;
+    color: #18181B;
+}
+
+.trait {
+    width: 80px;
+    height: 4px;
+    background-color: #EA580C;
+    margin: auto;
+    border-radius: 2px;
+}
+
