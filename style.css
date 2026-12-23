@@ -19,24 +19,30 @@
     border-bottom: 3px solid #ea580c;
 }
 
-.haut_page button {
-    background-color: transparent;
-    border: none;
+.haut_page a {
+    text-decoration: none;
     color: white;
+}
+
+.haut_page nav {
+    display: flex;
+    gap: 15px;
+}
+
+.haut_page nav a {
     font-size: 16px;
     padding: 10px 20px;
     border-radius: 5px;
-    cursor: pointer;
     transition: 0.2s;
 }
 
-.haut_page nav button:hover {
-    background-color: #ea580c;
+.haut_page nav a:hover {
+    background-color: #EA580C;
 }
+
 .haut_page .logo {
     font-size: 26px;
     font-weight: bold;
-    padding: 0;
 }
 body {
     margin: 0;
@@ -139,6 +145,16 @@ body {
     transition: 0.3s ease;
     
 }
+.ancien_prix {
+    color: #777777;
+    font-size: 16px;
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+.ancien_prix:empty {
+    display: none;
+}
 .template:hover {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
@@ -228,4 +244,151 @@ footer {
     margin-top: 30px;
     font-size: 14px;
     color: #AAAAAA;
+}
+
+.filtres {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.filtres select {
+    padding: 12px 20px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filtres select:hover {
+    border-color: #EA580C;
+}
+
+.filtres button {
+    background-color: #18181B;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtres button:hover {
+    background-color: #EA580C;
+}
+
+#popup {
+    width: 400px;
+    max-width: 80%;
+    padding: 30px;
+    border: none;
+    border-top: 5px solid #EA580C;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+    animation: ouverture 0.3s ease;
+}
+
+#popup h2 {
+    color: #EA580C;
+}
+
+#popup p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+#popup::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+#popup button {
+    background-color: #EA580C;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#popup button:hover {
+    background-color: #18181B;
+}
+
+@keyframes ouverture {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.apropos {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.bloc_apropos {
+    background-color: white;
+    padding: 35px 40px;
+    border-radius: 12px;
+    border-left: 5px solid #EA580C;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.bloc_apropos:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.numero {
+    color: #EA580C;
+    font-size: 40px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.bloc_apropos h2 {
+    color: #18181B;
+    font-size: 26px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.bloc_apropos p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.technologies span {
+    background-color: #18181B;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
 }

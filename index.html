@@ -9,17 +9,26 @@
     <title>MX-garage</title>
 </head>
 
+<dialog id="popup">
+    <h2>Information !</h2>
+
+<p>MX_GARAGE est un site fictif réalisé dans le cadre
+de ma SAÉ14. Aucune moto n'est réellement en vente !</p>
+
+<button id="fermer">J'ai compris</button>
+</dialog>
+
 <body>
     <header>
-        <div class="haut_page">
-            <button class="logo">MX_GARAGE</button>
-            <nav>
-                <button>Accueil</button>
-                <button>Boutique</button>
-                <button>A propos</button>
-            </nav>
-        </div>
-    </header>
+    <div class="haut_page">
+        <a href="index.html" class="logo">MX_GARAGE</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="boutique.html">Boutique</a>
+            <a href="apropos.html">À propos</a>
+        </nav>
+    </div>
+</header>
     <div class="baniere">
         <h1>Vivez la passion du motocross !</h1>
         <h2>Retrouvez une selection de moto cross et dirt bike, neuves et d'occasions garanties jusqu'à 3 ans !
@@ -38,7 +47,10 @@
                 <p class="cylindree"></p>
                 <p class="annee"></p>
                 <p class="etat"></p>
-                <p class="prix"></p>
+                <p class="prix">
+    <del class="ancien_prix"></del>
+    <span class="prix_actuel"></span>
+</p>
                 <button>Acheter</button>
 
             </div>

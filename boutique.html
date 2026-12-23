@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MX_GARAGE - Boutique</title>
+</head>
+
+<dialog id="popup">
+    <h2>Information !</h2>
+
+<p>MX_GARAGE est un site fictif réalisé dans le cadre
+de ma SAÉ14. Aucune moto n'est réellement en vente !</p>
+
+<button id="fermer">J'ai compris</button>
+</dialog>
+
+<body id="boutique">
+
+    <header>
+    <div class="haut_page">
+        <a href="index.html" class="logo">MX_GARAGE</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="boutique.html">Boutique</a>
+            <a href="apropos.html">À propos</a>
+        </nav>
+    </div>
+</header>
+
+    <main>
+
+        <h1 class="titre_section">Nos motos</h1>
+        <div class="trait"></div>
+
+
+        <div class="filtres">
+    <select id="tri">
+        <option value="">Trier par</option>
+        <option value="prixCroissant">Prix croissant</option>
+        <option value="prixDecroissant">Prix décroissant</option>
+        <option value="ccCroissant">Cylindrée croissante</option>
+        <option value="ccDecroissant">Cylindrée décroissante</option>
+        <option value="neuf">Neuf en premier</option>
+        <option value="occasion">Occasion en premier</option>
+    </select>
+</div>
+
+
+        <div class="carte">
+
+            <template id="modele-carte">
+                <div class="template">
+                    <img alt="">
+                    <h3></h3>
+                    <p class="cylindree"></p>
+                    <p class="annee"></p>
+                    <p class="etat"></p>
+                    <p class="prix">
+    <del class="ancien_prix"></del>
+    <span class="prix_actuel"></span>
+</p>
+                    <button>Voir la moto</button>
+                </div>
+            </template>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="bas_page">
+
+            <div>
+                <h3>MX_GARAGE</h3>
+                <p>Votre spécialiste motocross et dirt bike.</p>
+            </div>
+
+            <div>
+                <h3>Navigation</h3>
+                <a href="index.html">Accueil</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="apropos.html">À propos</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>contact@mxgarage.fr</p>
+                <p>02 00 00 00 00</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© 2026 MX_GARAGE - Tous droits réservés <br> Projet sae 14</p>
+    </footer>
+
+</body>
+
+</html>
