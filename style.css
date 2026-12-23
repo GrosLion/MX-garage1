@@ -170,3 +170,62 @@ body {
     border-radius: 2px;
 }
 
+.voir_boutique {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.voir_boutique a {
+    display: inline-block;
+    background-color: #EA580C;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voir_boutique a:hover {
+    background-color: #18181B;
+    transform: translateY(-4px);
+}
+footer {
+    background-color: #18181B;
+    color: white;
+    border-top: 3px solid #EA580C;
+    padding: 30px;
+}
+
+.bas_page {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.bas_page h3 {
+    color: #EA580C;
+}
+
+.bas_page a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: 0.2s;
+}
+
+.bas_page a:hover {
+    color: #EA580C;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #444444;
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #AAAAAA;
+}
