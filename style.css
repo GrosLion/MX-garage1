@@ -392,3 +392,93 @@ footer {
     font-size: 14px;
     font-weight: bold;
 }
+
+@media (max-width: 1024px) {
+
+    .carte {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .baniere {
+        height: 400px;
+        padding: 20px;
+    }
+
+    .baniere h1 {
+        font-size: 32px;
+    }
+
+    .baniere h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .haut_page {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .haut_page nav {
+        gap: 5px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .haut_page nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .baniere {
+        height: auto;
+        min-height: 350px;
+        padding: 20px;
+    }
+
+    .baniere h1 {
+        font-size: 28px;
+    }
+
+    .baniere h2 {
+        font-size: 17px;
+    }
+
+    .titre_section {
+        font-size: 26px;
+    }
+
+    .carte {
+        padding: 20px;
+    }
+
+    .template {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .bas_page {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .bloc_apropos {
+        padding: 20px;
+    }
+
+    .bloc_apropos h2 {
+        font-size: 22px;
+    }
+
+    .bloc_apropos p {
+        font-size: 16px;
+    }
+
+    .technologies {
+        justify-content: center;
+    }
+}
