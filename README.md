@@ -23,3 +23,8 @@ fichier de stockage des offres de motos.
 JavaScript :  
 programme qui permet de générer les offres dynamiquement sur la page d'accueil et la boutique a partir d'un template html  
 
+outils necessaire :  
+Aucun (si ce n'est un lecteur de texte comme vscode ou notepade)  
+
+lien du site :   
+https://groslion.github.io/MX-garage1/
